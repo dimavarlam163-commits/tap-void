@@ -1,0 +1,11 @@
+{
+  "name": "TAP VOID",
+  "short_name": "TAP VOID",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#090611",
+  "theme_color": "#090611",
+  "description": "Минималистичная тапалка с прокачкой",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
